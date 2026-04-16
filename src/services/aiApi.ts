@@ -1,0 +1,1 @@
+// aiApi.ts - Service gọi API cho các tính năng AI (chat, gợi ý, tìm kiếm)

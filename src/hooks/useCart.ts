@@ -1,0 +1,1 @@
+//Cung cấp các lệnh: addToCart(), removeFromCart(), clearCart().

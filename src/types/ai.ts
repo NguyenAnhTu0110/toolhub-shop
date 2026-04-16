@@ -1,0 +1,1 @@
+//Định nghĩa cấu trúc tin nhắn { role: 'user' | 'ai', content: string, timestamp: number }.

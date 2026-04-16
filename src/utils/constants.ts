@@ -1,0 +1,1 @@
+// constants.ts - Định nghĩa các hằng số dùng chung trong ứng dụng

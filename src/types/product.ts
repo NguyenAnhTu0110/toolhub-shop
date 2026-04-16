@@ -1,0 +1,1 @@
+//Quy định một Sản phẩm phải có id (string), price (number), power (string).

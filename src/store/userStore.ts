@@ -1,0 +1,1 @@
+//Lưu thông tin id, name, role (Admin hay Customer) của người đang đăng nhập.

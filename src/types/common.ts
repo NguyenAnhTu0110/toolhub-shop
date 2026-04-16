@@ -1,0 +1,1 @@
+// common.ts - Định nghĩa kiểu dữ liệu dùng chung (user, pagination, entity...)

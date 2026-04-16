@@ -1,0 +1,1 @@
+// textParsers.ts - Các hàm phân tích và xử lý văn bản

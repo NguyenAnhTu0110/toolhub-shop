@@ -1,0 +1,1 @@
+// api.ts - Định nghĩa kiểu dữ liệu cho request/response API

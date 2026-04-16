@@ -1,0 +1,1 @@
+//Quy định User có Role bắt buộc là "GUEST" | "CUSTOMER" | "ADMIN".

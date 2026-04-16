@@ -1,0 +1,1 @@
+// helpers.ts - Các hàm tiện ích hỗ trợ xử lý logic chung

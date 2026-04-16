@@ -1,0 +1,1 @@
+// uiStore.ts - Store quản lý trạng thái giao diện (theme, modal, sidebar, loading...)

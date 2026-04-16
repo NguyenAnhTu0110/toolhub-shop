@@ -1,0 +1,1 @@
+// authApi.ts - Service gọi API cho xác thực và đăng nhập người dùng

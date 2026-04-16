@@ -1,0 +1,1 @@
+//Xử lý luồng stream chữ chạy ra từ từ giống hệt ChatGPT.

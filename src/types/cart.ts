@@ -1,0 +1,1 @@
+// cart.ts - Định nghĩa kiểu dữ liệu cho giỏ hàng và sản phẩm trong giỏ
